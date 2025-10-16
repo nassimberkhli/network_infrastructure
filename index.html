@@ -22,13 +22,36 @@
                     <img src="img/logo.png" alt="Logo" class="logo">
                     <span class="logo-text">infra</span>
                 </a>
-                <ul class="nav-links">
-                    <li><a href="#home" data-route="home" class="nav-link active">Accueil</a></li>
-                    <li><a href="#project" data-route="project" class="nav-link">Notre Projet</a></li>
-                    <li><a href="#documentation" data-route="documentation" class="nav-link">Documentation</a></li>
-                    <li><a href="#challenges" data-route="challenges" class="nav-link">Difficultés</a></li>
-                    <li><a href="#contact" data-route="contact" class="nav-link">Contact</a></li>
-                </ul>
+                <div class="nav-right">
+                    <ul class="nav-links">
+                        <li><a href="#home" data-route="home" class="nav-link active">Accueil</a></li>
+                        <li><a href="#project" data-route="project" class="nav-link">Notre Projet</a></li>
+                        <li><a href="#documentation" data-route="documentation" class="nav-link">Documentation</a></li>
+                        <li><a href="#challenges" data-route="challenges" class="nav-link">Difficultés</a></li>
+                        <li><a href="#contact" data-route="contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    <div class="language-selector">
+                        <button class="lang-dropdown-btn" id="langDropdownBtn">
+                            <span class="lang-flag">🇫🇷</span>
+                            <span class="lang-name">Français</span>
+                            <span class="lang-arrow">▼</span>
+                        </button>
+                        <div class="lang-dropdown-menu" id="langDropdownMenu">
+                            <button class="lang-option active" data-lang="fr">
+                                <span class="lang-flag">🇫🇷</span>
+                                <span>Français</span>
+                            </button>
+                            <button class="lang-option" data-lang="en">
+                                <span class="lang-flag">🇬🇧</span>
+                                <span>English</span>
+                            </button>
+                            <button class="lang-option" data-lang="es">
+                                <span class="lang-flag">🇪🇸</span>
+                                <span>Español</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
                 <div class="mobile-menu-toggle">
                     <span></span>
                     <span></span>
@@ -46,8 +69,27 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Infrastructure Réseau. Tous droits réservés.</p>
-            <p class="footer-credits">Conçu par Nassim Berkhli & El Mokhtar Boussalef</p>
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-flags">
+                        <img src="img/mauritanie.png" alt="Mauritanie" class="footer-flag" title="Mauritanie">
+                        <img src="img/maroc.png" alt="Maroc" class="footer-flag" title="Maroc">
+                        <img src="img/france.png" alt="France" class="footer-flag" title="France">
+                    </div>
+                </div>
+                <div class="footer-center">
+                    <p>&copy; 2025 Infrastructure Réseau. Tous droits réservés.</p>
+                    <p class="footer-credits">Conçu par Nassim Berkhli & El Mokhtar Boussalef</p>
+                </div>
+                <div class="footer-right">
+                    <div class="footer-logos">
+                        <a href="https://www.epita.fr" target="_blank" rel="noopener noreferrer" class="footer-logo-link" title="EPITA">
+                            <img src="img/Epita.png" alt="EPITA" class="footer-logo">
+                        </a>
+                        <img src="img/tcom-dos-blanc.png" alt="TCOM" class="footer-logo">
+                    </div>
+                </div>
+            </div>
         </div>
     </footer>
 
