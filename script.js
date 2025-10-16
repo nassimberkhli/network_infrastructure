@@ -34,10 +34,10 @@ class SPARouter {
                 availability_desc: 'Redondance et basculement automatique pour une continuité de service',
                 team_title: 'Les Créateurs',
                 team_description: 'L\'équipe d\'experts derrière cette infrastructure réseau innovante',
-                nassim_role: 'Architecte Réseau',
-                nassim_desc: 'Expert en conception et déploiement d\'infrastructures réseau complexes',
-                mokhtar_role: 'Ingénieur Réseau',
-                mokhtar_desc: 'Spécialiste en sécurité réseau et optimisation des performances',
+                nassim_role: 'Ingénieur en informatique - Junior',
+                nassim_desc: 'Élève modèle qui excelle dans tous les domaines, toujours premier, même quand il ne veut pas.',
+                mokhtar_role: 'Ingénieur en informatique - Junior',
+                mokhtar_desc: 'Esprit brillant, encyclopédie vivante et modèle à suivre… selon lui.',
                 
                 // Project page
                 project_title: 'Notre Projet',
